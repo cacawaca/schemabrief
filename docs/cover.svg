@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 451" width="1200" height="451" role="img" aria-label="schemabrief: Your SQL schema in a few lines">
+<clipPath id="c"><rect width="1200" height="451" rx="14"/></clipPath>
+<g clip-path="url(#c)">
+<rect width="1200" height="451" fill="#15181B"/>
+<rect width="1200" height="196" fill="#F2B632"/>
+<text x="48" y="104" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="76" font-weight="700" letter-spacing="-3" fill="#15181B">schemabrief</text>
+<text x="51" y="156" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="29" fill="#15181B">Your SQL schema in a few lines</text>
+<text x="1152" y="52" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#15181B">Saving tokens</text>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="19" fill="#B9C0C6">
+<text x="48" y="246" xml:space="preserve"><tspan fill="#F2B632">$</tspan><tspan fill="#fff"> schemabrief pagila-schema.sql --tables inventory --with-related</tspan></text>
+<text x="48" y="273" xml:space="preserve">film(film_id pk, title text, description? text, release_year? year, language_id -&gt; language.lan…</text>
+<text x="48" y="300" xml:space="preserve">inventory(inventory_id pk, film_id -&gt; film.film_id, store_id -&gt; store.store_id, last_update tim…</text>
+<text x="48" y="327" xml:space="preserve">rental(rental_id pk, rental_date timestamptz, inventory_id -&gt; inventory.inventory_id, customer_…</text>
+<text x="48" y="354" xml:space="preserve">store(store_id pk, manager_staff_id int unique, address_id -&gt; address.address_id, last_update t…</text>
+<text x="48" y="381" xml:space="preserve">enum mpaa_rating: G | PG | PG-13 | R | NC-17</text>
+<text x="48" y="408" xml:space="preserve">4 of 16 tables, 55 partitions left out: <tspan fill="#F2B632">~22,461</tspan> tokens -&gt; <tspan fill="#F2B632">~227</tspan> (estimate: bytes / 4)</text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,41 @@
+{
+  "name": "schemabrief",
+  "version": "0.1.0",
+  "description": "Turn SQL DDL, dumps and migrations into a compact schema for AI prompts, or a Mermaid ER diagram.",
+  "type": "module",
+  "bin": {
+    "schemabrief": "bin/schemabrief.js"
+  },
+  "exports": "./src/index.js",
+  "files": [
+    "bin",
+    "src",
+    "README.ru.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "sql",
+    "schema",
+    "ddl",
+    "postgresql",
+    "mysql",
+    "sqlite",
+    "sql-server",
+    "erd",
+    "mermaid",
+    "llm",
+    "prompt",
+    "ai",
+    "cli"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cacawaca/schemabrief.git"
+  }
+}
